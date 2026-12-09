@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "working_memory": {
+    "enabled": false,
+    "repository": null,
+    "ref": "main",
+    "principles_path": null
+  },
+  "agents": []
+}
