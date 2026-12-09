@@ -1,0 +1,11 @@
+{
+  "name": "enslinje",
+  "version": "1.2.0",
+  "description": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang.",
+  "repository": "https://github.com/gUUnnar/Enslinje",
+  "keywords": [
+    "beslut",
+    "kravarbete",
+    "principer"
+  ]
+}
