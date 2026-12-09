@@ -1,0 +1,6 @@
+interface:
+  display_name: Enslinje
+  short_description: Kritisk granskning och beslut
+  default_prompt: Aktivera Enslinje och läs aktuella arbetsprinciper.
+policy:
+  allow_implicit_invocation: true
