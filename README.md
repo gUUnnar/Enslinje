@@ -54,4 +54,4 @@ The [acceptance tests](skills/enslinje/references/acceptance-tests.md) define th
 
 ## Licence
 
-A licence has not yet been selected. Public visibility alone does not grant an open-source licence.
+Enslinje is released under the [MIT License](LICENSE).
