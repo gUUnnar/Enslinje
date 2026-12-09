@@ -1,0 +1,17 @@
+{
+  "name": "enslinje",
+  "owner": {
+    "name": "Enslinje"
+  },
+  "metadata": {
+    "description": "Enslinje – distribution för Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "enslinje",
+      "source": "./",
+      "version": "1.2.0",
+      "description": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang."
+    }
+  ]
+}
