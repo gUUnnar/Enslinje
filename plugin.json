@@ -1,0 +1,21 @@
+{
+  "name": "enslinje",
+  "version": "1.2.0",
+  "description": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang.",
+  "repository": "https://github.com/gUUnnar/Enslinje",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": "Aktivera Enslinje och läs aktuella arbetsprinciper.",
+        "displayName": "Enslinje",
+        "shortDescription": "Krav, omdöme och vägval",
+        "longDescription": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang."
+      }
+    }
+  }
+}
