@@ -1,0 +1,22 @@
+{
+  "name": "enslinje",
+  "version": "1.2.0",
+  "description": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang.",
+  "repository": "https://github.com/gUUnnar/Enslinje",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": "Aktivera Enslinje och läs aktuella arbetsprinciper.",
+    "displayName": "Enslinje",
+    "shortDescription": "Krav, omdöme och vägval",
+    "longDescription": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang."
+  },
+  "skills": "./skills",
+  "keywords": [
+    "beslut",
+    "kravarbete",
+    "principer"
+  ]
+}
