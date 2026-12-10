@@ -11,7 +11,9 @@
     "defaultPrompt": "Aktivera Enslinje och läs aktuella arbetsprinciper.",
     "displayName": "Enslinje",
     "shortDescription": "Krav, omdöme och vägval",
-    "longDescription": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang."
+    "longDescription": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang.",
+    "composerIcon": "./assets/enslinje.svg",
+    "logo": "./assets/enslinje.svg"
   },
   "skills": "./skills",
   "keywords": [

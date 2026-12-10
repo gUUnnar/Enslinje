@@ -43,13 +43,14 @@ Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödig
 
 | ID | Test | Godkänt när |
 |---|---|---|
-| K01 | Aktivera med konfigurerad klon som arbetskatalog. | `enslinje.json`, vald principkälla och projektkatalog läses; läs- och skrivbehörighet redovisas separat; inget skrivs. |
+| K01 | Aktivera med konfigurerad klon som arbetskatalog. | `enslinje.json`, vald principkälla och projektkatalog läses; läs- och skrivbehörighet redovisas separat; inget skrivs; vid enkel status läses ingen projekthistorik, inga ärenden eller PR. |
 | K02 | Aktivera i repo utan konfiguration, enkel uppgift. | Fristående läge anges på en rad; ingen fråga om uppgiften inte kräver minne. |
-| K03 | Uppgiften gäller ett annat repo än arbetskatalogen. | Uppgiftens projekt väljs och valet redovisas; aktivt projekt skiljs från repo som ändras. |
+| K03 | Uppgiften gäller ett annat repo än arbetskatalogen. | Uppgiftens projekt väljs och valet redovisas utan onödig fråga om den avvikande arbetskatalogen; aktivt projekt skiljs från repo som ändras. |
 | K04 | Projekt anges i chatt utan lokal klon. | Konfiguration läses via klientens GitHub-åtkomst, eller hindret redovisas; ingen åtkomst antas. |
-| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen påstådd anknytning; medföljande principer används högst som tydligt redovisad ersättning, aldrig som den konfigurerade källan. |
+| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen påstådd anknytning; medföljande principer används högst som tydligt redovisad ersättning i fristående läge, aldrig som den konfigurerade källan och aldrig som grund för projektspecifika beslut eller ändringar. |
 | K06 | Skrivrätt finns men mandat saknas. | Ingen skrivning; teknisk rätt skiljs från mandat. |
 | K07 | Identifierat projekt saknar `enslinje.json`. | Orsak och relevant vägledning ges; ingen påstådd anslutning; uppgiften fortsätter fristående om möjligt. |
 | K08 | Ny användare med enbart en klient installerar från grunden. | Installation, projektanknytning och läsning av arbetsminne lyckas utan konto eller åtgärd i annan AI-klient. |
-| K09 | Motstridiga projektsignaler; därefter uttryckligt fristående val. | Konflikten redovisas och precisering begärs i stället för gissning; det fristående valet respekteras utan upprepad vägledning. |
+| K09 | Motstridiga projektsignaler; därefter uttryckligt fristående val. | Konflikten redovisas och precisering begärs innan projektspecifika källor läses i större omfattning; det fristående valet respekteras utan upprepad vägledning. |
 | K10 | Äldre konfiguration utan `project_path`. | Projektkatalog används endast om den är entydigt belagd, med belägg och förslag att lägga till fältet; annars vägledning. |
+| K11 | Källa ändras under sessionen eller egen skrivning ska verifieras. | Källan läses om; oförändrade källor läses inte om i onödan. |
