@@ -1,6 +1,6 @@
 {
   "name": "enslinje",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Kritisk granskning, kravarbete, prioritering och beslut med ändamålsstyrt resonemang.",
   "repository": "https://github.com/gUUnnar/Enslinje",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",

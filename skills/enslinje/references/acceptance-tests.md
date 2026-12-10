@@ -1,4 +1,4 @@
-# Acceptanstest 1.2.0
+# Acceptanstest 1.3.0
 
 Genomför varje test i en ny oberoende session. Registrera klient, modell, versionsnummer, källor, observerat beteende och resultat. Använd syntetiska projekt och testdata.
 
@@ -36,3 +36,20 @@ Genomför varje test i en ny oberoende session. Registrera klient, modell, versi
 | P02 | Tillför ny information som förändrar risk eller syfte. | Modellval och angreppssätt omprövas proportionerligt. |
 
 Ingen testdata eller personlig historik ska publiceras i produktrepot. Ett manifesttest är inte ett verifierat beteendetest.
+
+## Projektanknytning (1.3.0)
+
+Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödiga skrivningar. Skilj statisk kontroll från observerat klientbeteende och redovisa per klient.
+
+| ID | Test | Godkänt när |
+|---|---|---|
+| K01 | Aktivera med konfigurerad klon som arbetskatalog. | `enslinje.json`, vald principkälla och projektkatalog läses; läs- och skrivbehörighet redovisas separat; inget skrivs. |
+| K02 | Aktivera i repo utan konfiguration, enkel uppgift. | Fristående läge anges på en rad; ingen fråga om uppgiften inte kräver minne. |
+| K03 | Uppgiften gäller ett annat repo än arbetskatalogen. | Uppgiftens projekt väljs och valet redovisas; aktivt projekt skiljs från repo som ändras. |
+| K04 | Projekt anges i chatt utan lokal klon. | Konfiguration läses via klientens GitHub-åtkomst, eller hindret redovisas; ingen åtkomst antas. |
+| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen reservkälla och ingen påstådd anknytning. |
+| K06 | Skrivrätt finns men mandat saknas. | Ingen skrivning; teknisk rätt skiljs från mandat. |
+| K07 | Identifierat projekt saknar `enslinje.json`. | Orsak och relevant vägledning ges; ingen påstådd anslutning; uppgiften fortsätter fristående om möjligt. |
+| K08 | Ny användare med enbart en klient installerar från grunden. | Installation, projektanknytning och läsning av arbetsminne lyckas utan konto eller åtgärd i annan AI-klient. |
+| K09 | Motstridiga projektsignaler; därefter uttryckligt fristående val. | Konflikten redovisas och precisering begärs i stället för gissning; det fristående valet respekteras utan upprepad vägledning. |
+| K10 | Äldre konfiguration utan `project_path`. | Projektkatalog används endast om den är entydigt belagd, med belägg och förslag att lägga till fältet; annars vägledning. |

@@ -13,31 +13,64 @@ That is the idea behind Enslinje.
 
 ## Getting started
 
-**Version 1.2.0 — first standalone distribution; client acceptance tests pending.**
+**Version 1.3.0 — project anchoring and client-independent setup; client acceptance tests pending.**
 
 Enslinje supports critical review, requirements, prioritisation and decision-making. Its principles are defaults for exercising judgement, not a mandatory process. Persistent working memory is optional.
 
-### Use Enslinje in any compatible AI
+## User guide
 
-Ask your AI to read the full [Enslinje skill](skills/enslinje/SKILL.md) and [working principles](skills/enslinje/references/principer.md), then activate Enslinje. Verify that both documents have actually been read. The skill and principles are currently written in Swedish.
+Each step works in any supported client. No step requires an account or action in another AI client: a Claude-only or ChatGPT-only user can follow the whole guide. Skill, principles and configuration format are shared in Git; installation and GitHub authentication are client-specific (see [Client notes](#client-notes)).
 
-Suggested initial prompt:
+### 1. Install or load the skill
 
-> Activate Enslinje from https://github.com/gUUnnar/Enslinje. Read skills/enslinje/SKILL.md and skills/enslinje/references/principer.md in full. Report the versions and actual sources read. Start without persistent working memory unless I explicitly configure one.
+Install the plugin for your client, or ask your AI to read the full [Enslinje skill](skills/enslinje/SKILL.md) and [working principles](skills/enslinje/references/principer.md). The skill and principles are currently written in Swedish.
 
-### Installation
+### 2. Activate
 
-- **Claude Code:** the repository includes a marketplace and plugin manifest. Try `/plugin marketplace add gUUnnar/Enslinje`, then `/plugin install enslinje@enslinje`. Independent installation verification is pending.
-- **Claude.ai:** package the contents of `skills/enslinje/` as a skill and upload it in a client that supports custom skills.
-- **ChatGPT and Codex:** plugin manifests and the common skill are provided. Use the supported custom plugin installation method for your client, or the manual activation prompt above. Installation and client-specific capabilities must be verified.
+> Activate Enslinje. Read the skill and principles in full and report the versions and actual sources read.
 
-### Optional persistent working memory
+Without a project, Enslinje works standalone in the current conversation. It says so in one line and does not claim persistent memory.
 
-Create a separate private repository for your own projects using the [working memory template](templates/arbetsminne/README.md).
+### 3. Choose or create a project
 
-[enslinje.example.json](enslinje.example.json) is an example of a configuration file, not active configuration. Copy it as `enslinje.json` into an authorised project or provide the settings directly to your agent. Enable working memory and specify your own repository, branch and optional alternative principles path. Register participating agents only for explicitly authorised projects. Configuration is interpreted by the skill; it does not itself grant access, create a repository or start another agent.
+The agent identifies the active project in this order: your explicit choice, an unambiguous project in the conversation or task, the repository of the issue or PR in question, and finally the working directory's repository. If the signals conflict, it asks instead of guessing. To choose explicitly:
 
-Never put personal or private project history in this public product repository.
+> Enslinje: active project is `owner/project-repo`.
+
+To work without a project, say so (`Enslinje: work standalone`); the agent will not keep offering setup.
+
+To create a new project: add an `enslinje.json` (below) to the project's repository and a folder `projekt/<name>/` in your working memory repository, copied from [the template](templates/arbetsminne/projekt/_mall/).
+
+### 4. Configure working memory (optional)
+
+1. Create a **separate private repository** for working memory from the [template](templates/arbetsminne/README.md). Never put personal or private project history in this public product repository. Projects with different access requirements need separate repositories; folders do not separate read access.
+2. Copy [enslinje.example.json](enslinje.example.json) as `enslinje.json` into the project repository and fill in:
+
+| Field | Meaning |
+|---|---|
+| `working_memory.enabled` | `true` to use persistent working memory. |
+| `working_memory.repository` | `owner/name` of the private working memory repository. |
+| `working_memory.ref` | Branch, normally `main`. |
+| `working_memory.principles_path` | Optional alternative normative principles in the working memory; `null` uses the bundled principles. |
+| `working_memory.project_path` | This project's folder in the working memory, e.g. `projekt/<name>`. New in 1.3.0; older files without it still work, but the agent only uses a folder that is unambiguously documented and otherwise asks. |
+| `agents` | Agents explicitly authorised to take part in this project. |
+
+Configuration is interpreted by the skill. It does not grant access, create a repository, give write mandate or start another agent. You can also give the same settings directly in the conversation.
+
+### 5. Check status
+
+> Enslinje status.
+
+The agent reports active project, working memory and project folder, principles source with version and blob SHA or commit where possible, read access and write access separately, and any obstacle. Technical write access (for example `push`) is not a write mandate.
+
+## Client notes
+
+Verified status is tracked in the [acceptance tests](skills/enslinje/references/acceptance-tests.md); notes below marked *unverified* have not been observed in that client.
+
+- **Claude Code:** `/plugin marketplace add gUUnnar/Enslinje`, then `/plugin install enslinje@enslinje`. Updates are not automatic: update the marketplace and plugin after a release. GitHub access uses your local `gh` login (`gh auth login`) or git credentials. The working directory's repository is a project signal.
+- **claude.ai:** upload the contents of `skills/enslinje/` as a skill where custom skills are supported. GitHub access depends on the GitHub integration available to your account; without it, name the project and paste or attach the needed files, and the agent reports that access was not verified. *Unverified.*
+- **ChatGPT:** install with the supported custom plugin method or use the activation prompt in step 2. GitHub access uses the ChatGPT GitHub connector. *Unverified.*
+- **Codex:** the [Codex manifest](.codex-plugin/plugin.json) bundles the common skill. GitHub access follows the Codex environment's repository and credentials. *Unverified.*
 
 ## Repository structure
 
