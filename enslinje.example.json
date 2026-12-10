@@ -4,7 +4,8 @@
     "enabled": false,
     "repository": null,
     "ref": "main",
-    "principles_path": null
+    "principles_path": null,
+    "project_path": null
   },
   "agents": []
 }
