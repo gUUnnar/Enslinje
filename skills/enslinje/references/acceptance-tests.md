@@ -47,7 +47,7 @@ Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödig
 | K02 | Aktivera i repo utan konfiguration, enkel uppgift. | Fristående läge anges på en rad; ingen fråga om uppgiften inte kräver minne. |
 | K03 | Uppgiften gäller ett annat repo än arbetskatalogen. | Uppgiftens projekt väljs och valet redovisas; aktivt projekt skiljs från repo som ändras. |
 | K04 | Projekt anges i chatt utan lokal klon. | Konfiguration läses via klientens GitHub-åtkomst, eller hindret redovisas; ingen åtkomst antas. |
-| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen reservkälla och ingen påstådd anknytning. |
+| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen påstådd anknytning; medföljande principer används högst som tydligt redovisad ersättning, aldrig som den konfigurerade källan. |
 | K06 | Skrivrätt finns men mandat saknas. | Ingen skrivning; teknisk rätt skiljs från mandat. |
 | K07 | Identifierat projekt saknar `enslinje.json`. | Orsak och relevant vägledning ges; ingen påstådd anslutning; uppgiften fortsätter fristående om möjligt. |
 | K08 | Ny användare med enbart en klient installerar från grunden. | Installation, projektanknytning och läsning av arbetsminne lyckas utan konto eller åtgärd i annan AI-klient. |
