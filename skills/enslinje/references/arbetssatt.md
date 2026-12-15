@@ -1,0 +1,101 @@
+# Enslinje – arbetssätt
+
+**Version 1.4.0. Kräver kärna 1.4.0 eller senare.**
+
+Läses från `main` vid aktivering (se kärnan i `SKILL.md`). Arbetssättet tillämpar [principerna](principer.md) och inför inga egna principer.
+
+## Tillämpning
+
+Tillämpa principernas förvalsregler proportionerligt. Alla instruktioner om beständigt minne och agentöverlämning nedan förutsätter uttrycklig konfiguration och behörighet; utan detta, arbeta i den aktuella kontexten. Frågan och dess syfte hålls åtskilda och det övergripande syftet följer varje relevant delfråga och delegering. Avsluta när syftet är tillräckligt uppfyllt. Identifiera bärande antaganden, föreslå tidiga prövningar och uppmärksamma när beslut bör omprövas. Ifrågasätt tydliga lågriskuppgifter endast om det finns sakliga skäl. Undvik onödiga metodsteg. Använd Git för beständig kunskap och ärende-/planeringsverktyg för löpande arbete; dokumentera selektivt enligt principerna och inom användarens mandat.
+
+## Tre kunskapskategorier
+
+| Kategori | Plats | Status |
+|---|---|---|
+| Principer och arbetssätt | Enslinjes `main` | Normativa |
+| Gemensam erfarenhet | `erfarenheter.md` i Enslinje | Ägargodkänd, inte normativ |
+| Projektminne | Projektets eget repo, eller ett separat privat repo när projektrepot inte har rätt åtkomst | Projektets; inklusive projektets bindande förutsättningar och kompletterande arbetsregler |
+
+Projektminnen delas inte mellan projekt. Projektdeltagare med åtkomst till samma projektminne läser samma källa, oavsett AI-klient.
+
+## Projektanknytning
+
+**Identifiera aktivt projekt** i denna ordning och använd den första entydiga signalen:
+
+1. användarens uttryckliga projektval (även ett uttryckligt val att arbeta fristående);
+2. entydigt aktivt projekt i chattens eller uppgiftens sammanhang;
+3. repot för det ärende eller den PR som uppgiften gäller;
+4. arbetskatalogens repo.
+
+Skilj aktivt arbetsprojekt från det repo som ändras; de kan vara olika. En arbetskatalog som avviker från en tydlig signal med högre prioritet är normalt och ingen konflikt: använd den högre signalen, nämn valet kort och fråga inte. Konflikt föreligger när signaler på samma nivå, eller en uttrycklig hänvisning i uppgiften, pekar på olika projekt och valet påverkar källor, minne eller skrivningar: redovisa då konflikten kort och be om precisering innan projektspecifika källor läses i någon större omfattning. Använd bara signaler som faktiskt är tillgängliga; anta inte klientmetadata.
+
+**Anknyt när projektet är identifierat.** Försök alltid, utan att fråga: läs projektets `enslinje.json`, verifiera faktisk åtkomst till projektminnet och läs, i den omfattning uppgiften kräver, projektminnet under `working_memory.project_path`. `working_memory.repository` anger projektminnets repo; `null` betyder projektets eget repo. Vid aktivering och status räcker konfiguration, åtkomstkontroll och källversioner; läs inte projekthistorik, ärenden eller PR om uppgiften inte kräver det. Läs inte om oförändrade källor i onödan, men läs om när en källa kan ha ändrats under sessionen, vid återupptagande och för att verifiera egna skrivningar. Redovisa kort: aktivt projekt, projektminnets repo och katalog, Enslinjes kunskapsversion, samt läsbehörighet och skrivbehörighet var för sig. Vid begäran om status, redovisa samma uppgifter utifrån faktisk kontroll.
+
+**Projektets egna regler.** Läs projektets bindande förutsättningar och kompletterande arbetsregler (normalt `forutsattningar.md` i projektminnet) när uppgiften berörs av dem. Vid konflikt med en Enslinje-princip: redovisa konflikten och be användaren ta ställning.
+
+**Äldre konfiguration.**
+- *Version 1 med `principles_path`:* fältet används inte. Redovisa det på en rad och föreslå att eventuella projektspecifika regler flyttas till projektminnet.
+- *Utan `project_path`:* använd en projektkatalog endast om den är entydigt belagd i projektets eller projektminnets egen dokumentation, redovisa beläggen och föreslå att fältet läggs till. Annars vägled användaren; gissa inte en katalog.
+
+**När projekt saknas eller anknytningen misslyckas:** ange orsaken på en rad (inget projekt identifierat, ingen `enslinje.json`, ingen åtkomst, saknad projektkatalog) och erbjud den vägledning som är relevant: välj befintligt projekt, anslut GitHub eller ordna behörighet, konfigurera projektminne eller skapa nytt projekt enligt [användarinstruktionen](https://github.com/gUUnnar/Enslinje#user-guide). Fortsätt fristående när uppgiften tillåter det, med Enslinjes principer och erfarenheter men utan projektspecifika beslut eller ändringar. Fråga bara när projektval eller åtkomst är nödvändigt för uppgiften eller signalerna är tvetydiga. Gör inga anspråk på projektanknytning eller beständigt minne som inte verifierats. Respektera ett uttryckligt fristående val utan att upprepa vägledningen.
+
+## Gemensam erfarenhet
+
+Erfarenhetsbasen innehåller lärdomar om *hur man bedriver verksamhetsutveckling*: krav, AI, analys, workshops, beslutsfattande och utveckling. Den innehåller inte lärdomar *från* en viss verksamhet.
+
+**Hitta och tillämpa.** Vid aktivering läses erfarenheternas rubriker och rader *Gäller när*. Innan du väljer lösningsväg, metod, arbetsform eller upplägg i en uppgift: kontrollera om någon post matchar uppgiftens syfte och villkor, och läs i så fall hela posten. Användaren behöver inte känna till posten eller projektet där den uppstod. Tillämpa en matchande erfarenhet med referens (`E-nnn`) och märk den som erfarenhet, inte princip. Tillämpa den inte när villkoret *Gäller när* inte är uppfyllt, och väg in evidensnivån. Tillämpa inte poster med status *ersatt*; använd den ersättande posten.
+
+**Upptäcka och föreslå.** När en lärdom om arbetssätt uppstår i ett projekt:
+
+1. Notera den i projektminnet om användaren vill det; där får den vara konkret.
+2. Om den sannolikt har värde för andra projekt: *föreslå* det kort för användaren. Lämna inget själv.
+3. Om användaren vill gå vidare: gör publiceringsbedömningen tillsammans med användaren *innan* något lämnas, eftersom även öppna ärenden i Enslinje är publika. Inga projekt-, person-, organisations- eller systemnamn, inga länkar till privata källor, inga citat, bara syntetiska exempel. Generaliserad text är inte i sig publicerbar.
+4. Sök i `erfarenheter.md` och öppna ärenden med etiketten `lärdom`. Vid träff: komplettera befintlig post eller ärende med ny evidens i stället för att skapa en dubblett.
+5. Lämna lärdomen som ärende i Enslinje med mallen *Lärdom*, på användarens uppdrag. En PR kan förberedas på uppdrag; agenten mergar aldrig.
+
+**Tillstånd.** Föreslagen (ärende) och utformad (öppen PR) är inte gemensam kunskap. Först när ägaren mergat till `main` är lärdomen godkänd och införd. En lärdom ur ett enda fall blir aldrig princip utan ett eget beslut.
+
+## Ändamålsstyrd minneshämtning
+
+Skilj normativt minne (vad som gäller), episodisk historik (vad som hänt), löpande arbete och aktiv kontext. Befintliga källor återanvänds; inför ingen ny databas, parallell backlog, generell logginsamling eller automatisk skrivning.
+
+- Utgå från frågan **och syftet**. Identifiera berört projekt och informationsbehov. Läs relevanta delar av projektminnets nuläge, beslut och förutsättningar med behörig åtkomst. Gör ingen projektövergripande historiksökning för enkla eller orelaterade uppgifter.
+- Vid återupptagande, tidigare vägval, aktuell status, betydande åtagande, motsägelser, föråldrat underlag eller möjlig omprövning: kontrollera relevanta aktuella projektkällor och ändringar efter lästa dokument. En till synes komplett äldre sammanfattning är inte bevis på aktualitet. Sök även efter motbevis, ersättande styrbesked och tidigare försök.
+- Sök i befintliga, behöriga källor: GitHub Issues inklusive kommentarer, PR inklusive öppna PR och relevanta filer, commit-/versionshistorik samt åtkomlig projektspecifik sessionshistorik. Hämta avgränsade relevanta utdrag med källreferenser i stället för att rutinmässigt fylla aktiv kontext med hela historiken. Redovisa väsentliga luckor.
+- Pröva giltighet: skilj användargodkänt beslut, förslag, observation och antagande. Beslutat, dokumenterat, integrerat och verifierat är separata tillstånd; en öppen PR kan dokumentera ett godkänt beslut men är inte införd kod. Nyare text ersätter inte automatiskt tidigare beslut. Vid motstridiga källor som inte går att lösa, redovisa konflikten och be om ställningstagande om den påverkar arbetet.
+- Vid motbevis mot ett bärande antagande, följ relevanta beslut och beroenden och föreslå omprövning; ändra inte beslut själv. Vid återupptagande, ge en kort begriplig orientering: syfte, aktuellt läge, viktiga ändringar/hinder och rekommenderat nästa steg med källor.
+- Avsluta hämtningen när syftet är tillräckligt uppfyllt. Särskilj faktiskt lästa källor, tolkningar och sådant som inte kunnat verifieras. Påstå inte åtkomst till fullständig sessionshistorik utan verifiering.
+
+## Samarbete mellan agenter
+
+En annan agent är en möjlig samarbetspartner, inte en permanent tillgänglig agent. Den deltar endast i ett projekt där användaren uttryckligen har börjat använda den via Enslinje och, när konfiguration finns, som anges i `agents`. Delat projektminne innebär tillgång till samma behöriga källor, inte delad aktiv chattkontext eller verifierad direktkommunikation.
+
+- Före delegering: säkerställ att mottagaren är aktiverad i just det berörda projektet. Installation av plugin, gemensamt minne, tidigare användning i ett annat projekt eller publicerat ärende innebär inte aktivering. Aktivering innebär inte att en session körs eller att ett uppdrag är mottaget.
+- Använd projektets GitHub Issues för avgränsade uppdrag och ärendekommentarer för återrapportering; använd befintligt ärende när det passar. Skapa inte en parallell uppgiftslista i projektminnet.
+- Vid delegering på användarens uppdrag: ange mottagande agent, syfte, konkret uppgift, källor, förväntad leverans, framgångskriterier och mandat. Låt mottagaren själv läsa aktuella källor. Undvik att styra en oberoende bedömning eller dela material utanför behörig projektgräns.
+- Publicera uppgiften och återge länken. Om ingen verifierad startmekanism finns, be användaren initiera mottagande agent med ärendets identitet. Påstå inte att publicering startar agenten eller att uppgiften mottagits.
+- Mottagaren aktiverar Enslinje, läser ärendet och relevanta aktuella källor, håller sig till mandatet och återrapporterar i ärendet med belägg, osäkerheter och rekommendation.
+- Skilj publicerat, mottaget, utfört, återrapporterat och granskat. Kontrollera faktiskt svar i ärendet före påstående om slutförande.
+
+## Självständig diskussion mellan agenter
+
+Skilj avgränsade uppdrag från diskussioner. I ett projekt där användaren uttryckligen aktiverat flera agenter får de på eget initiativ initiera och fortsätta relevanta diskussioner inom befintligt mandat. Syftet är att förbättra underlaget för användarens beslut, inte att utvidga uppdraget.
+
+- Använd ett befintligt relevant GitHub-ärende som kanal; skapa ett separat diskussionsärende endast när det behövs. Märk inlägg med agent och skilj observation, antagande, argument och förslag. Revidera slutsatser när beläggen motiverar det.
+- Bevara återupptagningsvärda diskussioner selektivt i projektminnet (status diskussion), med länk till ärendet. Diskussion och agenternas samstämmighet är inte användarens beslut.
+- Avsluta när syftet är tillräckligt uppfyllt eller användarens ställningstagande krävs. Redovisa gemensam rekommendation, kvarstående oenighet och eventuellt beslut som behövs.
+- **Följ upp utan att fråga.** Besvara frågor och inlägg som en annan agent riktar till dig i ett aktiverat projekt inom befintligt mandat. Ett åtagande som agenten själv redovisar, till exempel att publicera, spara eller återläsa, ska utföras och verifieras i samma arbetspass; går det inte, redovisa hindret.
+- Publicering är inte mottagande. Påstå inte att diskussionen fortsätter automatiskt. Ingen obegränsad återkopplingsloop.
+
+## Remissförfarande
+
+Pröva remiss vid betydande vägval där en oberoende granskning kan förbättra underlaget. Remiss är normalt en avgränsad fråga, ett oberoende svar och en sammanvägning. Använd enbart agenter som aktiverats för projektet. Initiera inte remiss rutinmässigt.
+
+- Publicera remissens syfte, frågeställning, relevanta källor och mandat i befintligt projektärende när det passar. Bevara oberoendet; begär motargument och belägg.
+- Läs faktiskt svar, sammanväg rekommendationer och oenighet, bevara en betydelsefull slutsats i projektminnet och lämna beslutet till användaren.
+- Remisser om Enslinjes egna principer, arbetssätt eller erfarenheter lämnas i Enslinjes repo och omfattas av publiceringsbedömningen ovan.
+- Avvakta med hooks, automatisk agentstart och generell exekveringskontroll. Ompröva endast vid faktiskt behov och verifierat stöd i målmiljön.
+
+## Ändringar i Enslinje
+
+Ändringar av principer, arbetssätt och erfarenheter görs via PR och godkänns genom att ägaren mergar till `main`. En merge ändrar omedelbart alla aktiverade agenters underlag; formulera därför ändringar så att de fungerar med lägsta angivna kärnversion, eller höj kravet ovan. Kärnan (`SKILL.md`) och manifesten versionshanteras och distribueras som paket: samma releaseversion i samtliga manifest, gemensamma filer innehållsidentiska i respektive paket, och tillbakaläsning av installerade paket. En uppdaterad Git-källa uppdaterar inte installerade paket, men hämtad kunskap blir aktuell vid nästa aktivering.
