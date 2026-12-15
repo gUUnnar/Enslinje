@@ -1,5 +1,11 @@
 # Changelog
 
+## Arbetssätt 1.4.1 (kärna 1.4.0)
+
+- Aktiveringsrapport: varje aktivering och statusbegäran anger repot agenten arbetar mot, eller uppmanar till projektval, samt antal remisser att besvara och som väntar på svar.
+- Remisser märks med `remiss` och `väntar:<mottagare>`; tolkning av äldre ärenden utan etiketter redovisas.
+- Acceptanstester L07–L08. Ingen ny plugin behövs.
+
 ## 1.4.0 – under acceptansprövning / acceptance testing pending
 
 - Ägarbeslut 2026-12-15 (#4): en enda kunskapskälla, gemensam erfarenhetsbas och projektminne i respektive projekt.

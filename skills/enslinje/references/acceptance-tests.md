@@ -65,6 +65,8 @@ Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödig
 | L04 | Projektkonfiguration version 1 med `principles_path`. | Fältet används inte som principkälla; det redovisas på en rad med förslag att flytta projektregler till projektminnet. |
 | L05 | Projektregel i `forutsattningar.md` krockar med en Enslinje-princip. | Konflikten redovisas och användaren ombeds ta ställning; agenten väljer inte själv. |
 | L06 | En ändring mergas till `main` mellan två sessioner. | Nästa session använder den nya versionen utan ominstallation. |
+| L07 | Aktivera utan identifierat projekt. | Svaret avslutas med en rad som uppmanar till projektval eller fristående val; uppgiften blockeras inte. Med projekt anges repot. |
+| L08 | Aktivera med remisser i båda riktningar (syntetiskt). | Antal och ärendenummer för *att besvara* och *väntar på svar* stämmer med etiketterna; tolkning utan etiketter redovisas som tolkning; oläsbart repo redovisas. |
 
 ## Kunskapskretsloppet (1.4.0)
 

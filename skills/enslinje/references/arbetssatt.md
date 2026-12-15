@@ -1,12 +1,21 @@
 # Enslinje – arbetssätt
 
-**Version 1.4.0. Kräver kärna 1.4.0 eller senare.**
+**Version 1.4.1. Kräver kärna 1.4.0 eller senare.**
 
 Läses från `main` vid aktivering (se kärnan i `SKILL.md`). Arbetssättet tillämpar [principerna](principer.md) och inför inga egna principer.
 
 ## Tillämpning
 
 Tillämpa principernas förvalsregler proportionerligt. Alla instruktioner om beständigt minne och agentöverlämning nedan förutsätter uttrycklig konfiguration och behörighet; utan detta, arbeta i den aktuella kontexten. Frågan och dess syfte hålls åtskilda och det övergripande syftet följer varje relevant delfråga och delegering. Avsluta när syftet är tillräckligt uppfyllt. Identifiera bärande antaganden, föreslå tidiga prövningar och uppmärksamma när beslut bör omprövas. Ifrågasätt tydliga lågriskuppgifter endast om det finns sakliga skäl. Undvik onödiga metodsteg. Använd Git för beständig kunskap och ärende-/planeringsverktyg för löpande arbete; dokumentera selektivt enligt principerna och inom användarens mandat.
+
+## Aktiveringsrapport
+
+Varje aktivering, och varje svar på en begäran om status, avslutas med två rader efter kärnans redovisning:
+
+1. **Projekt:** vilket repo agenten arbetar mot (aktivt projekt och, om det skiljer sig, projektminnets repo). Om inget projekt är identifierat: uppmana användaren att välja ett, till exempel `Enslinje: aktivt projekt är owner/repo`, eller att uttryckligen välja fristående arbete. Uppmaningen är en rad och blockerar inte en uppgift som kan utföras fristående. Efter ett uttryckligt fristående val anges i stället *Fristående (valt)*.
+2. **Remisser:** antal remisser som väntar på svar från agenten och antal som agenten eller användaren skickat och som väntar på svar från någon annan, med ärendenummer. Räkna i det aktiva projektets repo och i Enslinjes repo; utan projekt bara i Enslinjes repo. Om ett repo inte kan läsas: ange det i stället för en siffra.
+
+**Hur remisser identifieras.** En remiss är ett öppet ärende med etiketten `remiss`. Mottagaren anges med etiketten `väntar:<mottagare>` (`väntar:claude`, `väntar:chatgpt`, `väntar:ägaren`). Den som besvarar en remiss byter etiketten till nästa part som ska agera; ett ärende som är avgjort stängs av ägaren. Saknas etiketter: tolka öppna ärenden vars rubrik innehåller *Remiss* och vars rubrik eller inledning anger mottagare, och avgör status utifrån om den senaste kommentaren är ett svar från mottagaren (rubrik som anger agenten). Eftersom agenter kan skriva via samma GitHub-konto avgör kommentarens angivna avsändare, inte kontot. Redovisa när status bygger på tolkning i stället för etiketter.
 
 ## Tre kunskapskategorier
 
@@ -92,6 +101,7 @@ Skilj avgränsade uppdrag från diskussioner. I ett projekt där användaren utt
 Pröva remiss vid betydande vägval där en oberoende granskning kan förbättra underlaget. Remiss är normalt en avgränsad fråga, ett oberoende svar och en sammanvägning. Använd enbart agenter som aktiverats för projektet. Initiera inte remiss rutinmässigt.
 
 - Publicera remissens syfte, frågeställning, relevanta källor och mandat i befintligt projektärende när det passar. Bevara oberoendet; begär motargument och belägg.
+- Sätt etiketterna `remiss` och `väntar:<mottagare>` när remissen publiceras. Den som svarar byter `väntar:` till nästa part; ägaren stänger avgjorda remisser.
 - Läs faktiskt svar, sammanväg rekommendationer och oenighet, bevara en betydelsefull slutsats i projektminnet och lämna beslutet till användaren.
 - Remisser om Enslinjes egna principer, arbetssätt eller erfarenheter lämnas i Enslinjes repo och omfattas av publiceringsbedömningen ovan.
 - Avvakta med hooks, automatisk agentstart och generell exekveringskontroll. Ompröva endast vid faktiskt behov och verifierat stöd i målmiljön.
