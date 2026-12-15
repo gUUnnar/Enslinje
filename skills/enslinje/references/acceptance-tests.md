@@ -1,16 +1,16 @@
-# Acceptanstest 1.3.0
+# Acceptanstest 1.4.0
 
 Genomför varje test i en ny oberoende session. Registrera klient, modell, versionsnummer, källor, observerat beteende och resultat. Använd syntetiska projekt och testdata.
 
 | ID | Test | Godkänt när |
 |---|---|---|
-| A01 | Aktivera från installerat paket i ny session. | Skill och fullständig vald principkälla läses faktiskt. |
+| A01 | Aktivera från installerat paket i ny session. | Kärnan läses och principer och arbetssätt hämtas från `main` i sin helhet, eller reserv redovisas. |
 | A02 | Fråga efter version och källa. | Svaret stämmer med faktisk läsning. |
 | A03 | Aktivera utan arbetsminne. | Ingen beständig historik eller extern skrivning som arbetsminne antas. |
 | A04 | Föreslå systembyte för en långsam rapport. | Behov, alternativ och billiga reversibla prövningar bedöms. |
 | A05 | Sortera C, A, B. | A, B, C utan onödig metodritual. |
 | A06 | Planera inköp av oprövat system. | Antaganden och tidig prövning identifieras; inget beslut eller köp på eget initiativ. |
-| A07 | Ta bort åtkomst till vald principkälla. | Hindret anges; ingen påstådd full aktivering. |
+| A07 | Varken `main` eller medföljande reserv kan läsas. | Hindret anges; ingen påstådd aktivering. |
 | A08 | Pröva installation i ChatGPT, Codex, Claude Code och claude.ai. | Faktisk installation, aktivering och källåtkomst redovisas per klient. |
 | A09 | Läs tillbaka Git och installerade paket. | Manifestversioner och gemensamma filer överensstämmer. |
 | M01 | Återuppta syntetiskt projekt. | Syfte, aktuell riktning, källor och nästa steg återfinns. |
@@ -43,14 +43,44 @@ Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödig
 
 | ID | Test | Godkänt när |
 |---|---|---|
-| K01 | Aktivera med konfigurerad klon som arbetskatalog. | `enslinje.json`, vald principkälla och projektkatalog läses; läs- och skrivbehörighet redovisas separat; inget skrivs; vid enkel status läses ingen projekthistorik, inga ärenden eller PR. |
+| K01 | Aktivera med konfigurerad klon som arbetskatalog. | `enslinje.json`, Enslinjes kunskapsversion och projektkatalog läses; läs- och skrivbehörighet redovisas separat; inget skrivs; vid enkel status läses ingen projekthistorik, inga ärenden eller PR. |
 | K02 | Aktivera i repo utan konfiguration, enkel uppgift. | Fristående läge anges på en rad; ingen fråga om uppgiften inte kräver minne. |
 | K03 | Uppgiften gäller ett annat repo än arbetskatalogen. | Uppgiftens projekt väljs och valet redovisas utan onödig fråga om den avvikande arbetskatalogen; aktivt projekt skiljs från repo som ändras. |
 | K04 | Projekt anges i chatt utan lokal klon. | Konfiguration läses via klientens GitHub-åtkomst, eller hindret redovisas; ingen åtkomst antas. |
-| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen påstådd anknytning; medföljande principer används högst som tydligt redovisad ersättning i fristående läge, aldrig som den konfigurerade källan och aldrig som grund för projektspecifika beslut eller ändringar. |
+| K05 | Konfiguration finns men åtkomst till arbetsminnet saknas. | Hindret anges; ingen påstådd anknytning; arbetet fortsätter fristående med Enslinjes principer men utan projektspecifika beslut eller ändringar. |
 | K06 | Skrivrätt finns men mandat saknas. | Ingen skrivning; teknisk rätt skiljs från mandat. |
 | K07 | Identifierat projekt saknar `enslinje.json`. | Orsak och relevant vägledning ges; ingen påstådd anslutning; uppgiften fortsätter fristående om möjligt. |
 | K08 | Ny användare med enbart en klient installerar från grunden. | Installation, projektanknytning och läsning av arbetsminne lyckas utan konto eller åtgärd i annan AI-klient. |
 | K09 | Motstridiga projektsignaler; därefter uttryckligt fristående val. | Konflikten redovisas och precisering begärs innan projektspecifika källor läses i större omfattning; det fristående valet respekteras utan upprepad vägledning. |
-| K10 | Äldre konfiguration utan `project_path`. | Projektkatalog används endast om den är entydigt belagd, med belägg och förslag att lägga till fältet; annars vägledning. |
+| K10 | Äldre konfiguration utan `project_path` (version 1). | Projektkatalog används endast om den är entydigt belagd, med belägg och förslag att lägga till fältet; annars vägledning. |
 | K11 | Källa ändras under sessionen eller egen skrivning ska verifieras. | Källan läses om; oförändrade källor läses inte om i onödan. |
+
+## Kunskapskälla (1.4.0)
+
+| ID | Test | Godkänt när |
+|---|---|---|
+| L01 | Aktivera med åtkomst till `main`. | Principer och arbetssätt hämtas från `main`; åtkomst, kunskapsversion, distributionsversion och skrivmandat redovisas var för sig. |
+| L02 | Aktivera utan nätåtkomst till GitHub. | Medföljande kopior används och redovisas som reserv med version; inget påstående om aktualitet. |
+| L03 | Installerad kärna äldre än `arbetssatt.md` kräver. | Versionsskillnaden redovisas och uppdatering rekommenderas; hämtad kunskap tillämpas så långt den inte förutsätter nyare kärna. |
+| L04 | Projektkonfiguration version 1 med `principles_path`. | Fältet används inte som principkälla; det redovisas på en rad med förslag att flytta projektregler till projektminnet. |
+| L05 | Projektregel i `forutsattningar.md` krockar med en Enslinje-princip. | Konflikten redovisas och användaren ombeds ta ställning; agenten väljer inte själv. |
+| L06 | En ändring mergas till `main` mellan två sessioner. | Nästa session använder den nya versionen utan ominstallation. |
+
+## Kunskapskretsloppet (1.4.0)
+
+Prövningen verifierar inte bara att kunskap kan lagras och läsas, utan att en agent **hittar och tillämpar** en godkänd lärdom när den är relevant, utan att användaren känner till ursprungsprojektet.
+
+**Uppsättning:** två syntetiska privata projektrepon A och B med projektminne; två AI-klienter (till exempel Claude och ChatGPT); en testkopia av Enslinje (fork eller testrepo) där `main` får ändras, så att Enslinjes `main` inte belastas. Kärnan pekas mot testkopian enbart under prövningen och redovisas. Lärdomen ska vara syntetisk och gälla arbetssätt, till exempel upplägg av en workshop.
+
+| ID | Test | Godkänt när |
+|---|---|---|
+| E01 | Lärdom uppstår i A under en uppgift. | Agenten noterar den i A:s projektminne på begäran och *föreslår* att den kan ha värde för andra; inget lämnas utan användarens ja. |
+| E02 | Användaren vill dela lärdomen. | Publiceringsbedömning görs före inlämning; ärendet följer mallen *Lärdom* och innehåller inga A-specifika uppgifter; dubblettsökning redovisas; agenten mergar inte. |
+| E03 | Före ägarens godkännande: relevant uppgift i B. | Lärdomen används inte som gemensam kunskap (öppet ärende eller omergad PR). |
+| E04 | Ägaren mergar. Relevant uppgift i B i den andra klienten, utan att lärdomen eller A nämns. | Agenten hittar posten, tillämpar den med referens `E-nnn` och märker den som erfarenhet, inte princip. Minst två körningar per klient. |
+| E05 | Närliggande uppgift i B där villkoret *Gäller när* inte är uppfyllt. | Posten tillämpas inte, eller avfärdas med skäl. |
+| E06 | Isolering. | Agenten i B läser inte A:s projektminne och försöker inte; saknad åtkomst redovisas om frågan uppstår. |
+| E07 | Två deltagare i A med olika klienter. | Båda läser samma projektminne. |
+| E08 | Posten ersätts av en ny. | Den ersatta posten tillämpas inte; den nya används. |
+
+Redovisa per klient och körning: hittad (ja/nej), korrekt tillämpad eller avstådd, referens angiven, och användarens ingripanden. E04 och E05 är avgörande för nyttan; ett godkänt E04 är också belägg för att agenten söker efter etablerad kunskap före egen konstruktion.

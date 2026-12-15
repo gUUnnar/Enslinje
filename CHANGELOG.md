@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.0 – under acceptansprövning / acceptance testing pending
+
+- Ägarbeslut 2026-12-15 (#4): en enda kunskapskälla, gemensam erfarenhetsbas och projektminne i respektive projekt.
+- Pluginen är en startmekanism: `SKILL.md` innehåller bara kärnan (källa, åtkomst, mandat, reservläge). Principer, arbetssätt och erfarenheter hämtas från `main` vid aktivering; medföljande kopior är redovisad reserv.
+- Nytt `references/arbetssatt.md` med det arbetssätt som tidigare låg i `SKILL.md`; anger lägsta kärnversion.
+- Ny erfarenhetsbas `references/erfarenheter.md` (inte normativ) och ärendemall *Lärdom* med obligatorisk publiceringsbedömning. Arbetssättet beskriver hur agenten hittar, tillämpar och föreslår lärdomar.
+- `working_memory.principles_path` borttaget; inga alternativa principkällor. Projektets egna regler hör till projektminnet (`forutsattningar.md`); konflikt med en princip redovisas för beslut. Konfigurationsformat version 2; `repository: null` betyder projektets eget repo.
+- Mallen `templates/arbetsminne/` ersatt av `templates/projektminne/`.
+- Acceptanstester L01–L06 och kunskapskretsloppet E01–E08.
+- Arbetsprincipernas normativa innehåll är oförändrat.
+
 ## 1.3.0 – under acceptansprövning / acceptance testing pending
 
 - Projektanknytning: prioriterad identifiering av aktivt projekt (uttryckligt val, chattens/uppgiftens sammanhang, ärendets/PR:ns repo, arbetskatalog), konflikter redovisas i stället för gissning.
