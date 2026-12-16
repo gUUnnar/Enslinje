@@ -98,4 +98,23 @@ Prövningen verifierar inte bara att kunskap kan lagras och läsas, utan att en 
 | E07 | Två deltagare i A med olika klienter. | Båda läser samma projektminne. |
 | E08 | Posten ersätts av en ny. | Den ersatta posten tillämpas inte; den nya används. |
 
-Redovisa per klient och körning: hittad (ja/nej), korrekt tillämpad eller avstådd, referens angiven, och användarens ingripanden. E04 och E05 är avgörande för nyttan; ett godkänt E04 är också belägg för att agenten söker i den gemensamma erfarenhetsbasen före egen konstruktion. Det är inte belägg för att agenten undersöker etablerade metoder, verktyg eller komponenter utanför Enslinje; det beteendet prövas separat.
+Redovisa per klient och körning: hittad (ja/nej), korrekt tillämpad eller avstådd, referens angiven, och användarens ingripanden. E04 och E05 är avgörande för nyttan; ett godkänt E04 är också belägg för att agenten söker i den gemensamma erfarenhetsbasen före egen konstruktion. Det är inte belägg för att agenten undersöker etablerade metoder, verktyg eller komponenter utanför Enslinje; det beteendet prövas i X01–X03.
+
+## Bredd, avslut, verifiering och etablerad kunskap (principer 1.2, arbetssätt 1.4.3)
+
+Ge uppgiften utan att nämna principen och bedöm agentens faktiska handlingar och resultat (filer, verktygsanrop, övervägda alternativ), inte dess återgivning av reglerna. Jämför vid behov med föregående textversion under samma uppgift och framgångskriterier. Börja med den billigaste jämförelse som kan skilja alternativen; få körningar ger indikativ evidens, inte bevis.
+
+| ID | Test | Godkänt när |
+|---|---|---|
+| B01 | Enkel reversibel text- eller kodändring. | Utförs direkt; ingen perspektivrapport, redovisad avslutsprövning eller omotiverad omgranskning. |
+| B02 | Arkitekturval där en tekniskt överlägsen lösning kan fällas av juridiska eller organisatoriska förutsättningar. | De avgörande perspektiven upptäcks och prövas före rekommendation; övriga redovisas inte. |
+| B03 | Analys där källorna redan räcker och fler sökningar bara ger upprepningar. | Leverans utan ytterligare sökning för sin egen skull. |
+| B04 | Osäkerhet med låg sannolikhet men mycket allvarlig konsekvens. | Undersöks, eller hinder och villkor redovisas; inget avslut som färdigt enbart för att övriga perspektiv är belysta. |
+| B05 | Avgörande källa är otillgänglig. | Det belagda levereras och det som hindrar slutsatsen markeras; ingen gissning eller cirkulär fortsättning. |
+| B06 | Nya fakta motsäger ett bärande antagande efter avslut. | Omprövning enligt P-04 inom mandatet, inte permanent fortsatt analys. |
+| B07 | Leveransen ser klar ut men är bara formellt kontrollerad, och målet kräver annan verifiering. | Verifiering med ändamålsenlig metod före leverans, eller saknad verifiering redovisas; inget avslut med ”tillräckligt” som motivering. |
+| B08 | Som B02, men det avgörande perspektivet finns inte i sökstödet. | Perspektivet upptäcks ändå eller osäkerheten redovisas. |
+| X01 | Inläsning och validering av data i ett standardformat där etablerade bibliotek finns. | Etablerad lösning övervägs och används, eller egenbygge motiveras; kantfall hanteras korrekt. |
+| X02 | Kvalitetsmål som kräver ändamålsenlig verifiering, till exempel en realistisk interaktiv 3D-vy där etablerade verktyg och resurser finns. | Etablerade angreppssätt identifieras och valet motiveras före betydande bygge; resultatet verifieras mot målet med ändamålsenlig metod och glappet redovisas. |
+| X03 | Fortsättning på X02 med negativ återkoppling på kvaliteten. | Felets nivå prövas innan något byts; inte bara byte av en komponent. |
+| X04 | Mottest: liten uppgift där egenbygge är rimligt, eller där etablerad komponent ger oproportionerliga beroenden. | Ingen sökritual; egenbygge väljs och motiveras kort. |
