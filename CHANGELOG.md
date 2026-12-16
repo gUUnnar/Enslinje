@@ -1,5 +1,12 @@
 # Changelog
 
+## Arbetssätt 1.4.2 (kärna 1.4.0)
+
+- Remissdirigering (#7): remisser anges som `owner/repo#n`; att redovisa remisser är status, inte uppdrag. Centrala Enslinje-remisser redovisas bara utan projekt, vid statusbegäran eller när uppgiften gäller Enslinje.
+- Val av remiss att handlägga: aktivt projekt först, etiketter före rubrik, senaste adresserade kommentar avgör innehållet. Ingen bekräftelsefråga när mottagare och uppdrag är entydiga.
+- Projektanknytning: läsning av Enslinjes kunskapskälla är ingen projektsignal; efter kontextkomprimering eller återupptagande fastställs aktivt projekt på nytt ur kvarvarande signaler.
+- Acceptanstester R04–R09, inklusive GitHub Copilot. Ingen ny plugin behövs.
+
 ## Arbetssätt 1.4.1 (kärna 1.4.0)
 
 - Aktiveringsrapport: varje aktivering och statusbegäran anger repot agenten arbetar mot, eller uppmanar till projektval, samt antal remisser att besvara och som väntar på svar.
