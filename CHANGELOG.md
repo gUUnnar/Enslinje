@@ -1,5 +1,13 @@
 # Changelog
 
+## Principer 1.2 och arbetssätt 1.4.3 (kärna 1.4.0)
+
+- Ägarbeslut 2026-12-16 (#2, #3) efter remiss och sammanvägning. Baslinjeprövningen i Claude Code (10 av 10 godkända med föregående text) visade ingen brist; ändringarnas beteendeeffekt är inte verifierad. X02, X03, B07 och andra klienter, däribland Copilot, återstår.
+- P-01: kort breddprövning vid betydande vägval; fördjupa bara perspektiv som kan ändra valet, ett bärande antagande, framgångskriterierna eller en väsentlig risk. Ingen ny princip.
+- Tillämpning vid AI-agenter: undersök etablerade metoder, verktyg, komponenter, lösningsmönster och befintliga projektfunktioner före betydande lösningsval; bästa lösningsväg, inte maximalt återbruk; beroenden, licenser och förvaltning vägs in.
+- Arbetssätt: öppet sökstöd för breddprövning, prövning före nästa meningsfulla steg (avslut) och en gemensam regel för verifiering mot syfte och kvalitetsmål.
+- Acceptanstester B01–B08 och X01–X04. Ingen ny plugin behövs för normal aktivering; reservkopiorna i installerade paket (principer 1.1, arbetssätt 1.4.0) bör förnyas vid nästa release.
+
 ## Arbetssätt 1.4.2 (kärna 1.4.0)
 
 - Remissdirigering (#7): remisser anges som `owner/repo#n`; att redovisa remisser är status, inte uppdrag. Centrala Enslinje-remisser redovisas bara utan projekt, vid statusbegäran eller när uppgiften gäller Enslinje.

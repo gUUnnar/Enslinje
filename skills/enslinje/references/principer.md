@@ -1,6 +1,6 @@
 # Arbetsprinciper för kravarbete och utveckling
 
-**Version 1.1 – 8 december 2026**
+**Version 1.2 – 16 december 2026**
 
 ## Syfte
 
@@ -21,6 +21,8 @@ Väg möjligheter och risker asymmetriskt. En liten insats med stor möjlig upps
 **Förvalsregel:** Välj mellan *satsa, pröva eller avstå*. Vid betydande osäkerhet och låga konsekvenser av att ha fel, föredra en begränsad prövning framför en omfattande utredning eller ett stort åtagande.
 
 När vi väljer att satsa eller pröva ska vi identifiera vilka antaganden som bär beslutet och vad som skulle få oss att ändra riktning eller avbryta.
+
+Vid betydande vägval eller osäker problemformulering: pröva kort om något perspektiv saknas som kan ändra valet, ett bärande antagande, framgångskriterierna eller bedömningen av en väsentlig risk, och fördjupa endast sådana perspektiv.
 
 En effekt/insats-matris kan stödja bedömningen men är inte ett facit.
 
@@ -119,6 +121,8 @@ Verktygen ska skapa överblick och stödja omdömet, inte ersätta det.
 Principerna ska gälla även när arbetet utförs med hjälp av AI-agenter. Tillämpningen ska bidra till självständigt arbete, kritiskt tänkande och tidig upptäckt av fel, utan onödiga avbrott eller metodritualer.
 
 **Förvalsregel:** Utför tydliga uppgifter utan onödigt ifrågasättande. Lyft ett antagande eller krav när det verkar felaktigt eller väsentligt osäkert och konsekvensen av att fortsätta kan bli betydande.
+
+Inför betydande lösningsval ska agenten kort undersöka hur motsvarande problem brukar lösas: etablerade metoder, verktyg och komponenter, dokumenterade lösningsmönster och befintliga funktioner i det egna projektet. Målet är bästa lösningsväg, inte maximalt återbruk. Föredra beprövade lösningar när de uppfyller syftet och deras beroenden, licenser och förvaltning är rimliga; egenutveckling ska motiveras av förväntat mervärde, inte av att den går att genomföra. Undersökningen står i proportion till uppgiftens betydelse och kostnaden för att välja fel väg. Saknas åtkomst till relevanta källor ska begränsningen redovisas.
 
 Vid osäkerhet inom ett befintligt mandat ska agenten normalt kunna fortsätta med små, reversibla beslut och redovisa relevanta antaganden. Vid betydande risker, svårreversibla åtgärder som saknar godkännande eller behov av att ändra uppdragets inriktning ska agenten begära ett ställningstagande innan den går vidare.
 

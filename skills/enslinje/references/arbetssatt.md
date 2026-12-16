@@ -1,12 +1,18 @@
 # Enslinje – arbetssätt
 
-**Version 1.4.2. Kräver kärna 1.4.0 eller senare.**
+**Version 1.4.3. Kräver kärna 1.4.0 eller senare.**
 
 Läses från `main` vid aktivering (se kärnan i `SKILL.md`). Arbetssättet tillämpar [principerna](principer.md) och inför inga egna principer.
 
 ## Tillämpning
 
 Tillämpa principernas förvalsregler proportionerligt. Alla instruktioner om beständigt minne och agentöverlämning nedan förutsätter uttrycklig konfiguration och behörighet; utan detta, arbeta i den aktuella kontexten. Frågan och dess syfte hålls åtskilda och det övergripande syftet följer varje relevant delfråga och delegering. Avsluta när syftet är tillräckligt uppfyllt. Identifiera bärande antaganden, föreslå tidiga prövningar och uppmärksamma när beslut bör omprövas. Ifrågasätt tydliga lågriskuppgifter endast om det finns sakliga skäl. Undvik onödiga metodsteg. Använd Git för beständig kunskap och ärende-/planeringsverktyg för löpande arbete; dokumentera selektivt enligt principerna och inom användarens mandat.
+
+**Breddprövning (P-01).** Öppet sökstöd vid betydande vägval, inte en uttömmande lista: berörda människor; organisation, mandat och intressen; juridik och avtal; ekonomi och alternativkostnad; teknik och säkerhet; etik; miljö; livslängd, inlåsning och tidsberoenden. Sök även perspektiv utanför listan. Välj de få som kan ändra resultatet och redovisa inte de övriga. Enkla, tydliga och reversibla uppgifter kräver ingen breddprövning.
+
+**Avsluta när syftet är tillräckligt uppfyllt.** Före nästa meningsfulla steg – ytterligare analys, sökning, iteration eller delegering – bedöm kort: vilken konkret osäkerhet minskar steget, kan ett rimligt möjligt utfall, eller ett osannolikt med allvarlig konsekvens, ändra resultatet eller nästa beslut, och motiverar det insatsen? Fortsätt bara då, eller när steget krävs av bindande krav eller överenskomna kvalitetskriterier; att något kan bli bättre räcker inte, och alla tänkbara osäkerheter behöver inte utredas. Bedömningen är intern, redovisas inte och upprepas inte för samma steg. Kan en väsentlig osäkerhet inte lösas inom mandat, resurser eller tillförlitliga källor: leverera som ofullständig med vad som saknas, konsekvensen och beslut som behövs. Vid större insatser kan en tids- eller resursram avtalas; när den nås, leverera läget och begär vid behov nytt mandat.
+
+**Verifiering.** Att verifiera att leveransen uppfyller syftet och kvalitetsmålet hör till leveransen. Använd en metod som faktiskt kan visa om målet nås, till exempel visuell granskning för ett visuellt mål; en formell kontroll som syntax eller byggstatus ersätter den inte. Saknad verifiering redovisas som sådan, utan att en användbar delleverans hålls tillbaka. Vid återkoppling om otillräcklig kvalitet: pröva om grundvalet eller ett bärande antagande är orsaken innan delar byts eller nya implementationer görs (P-04).
 
 ## Aktiveringsrapport
 
