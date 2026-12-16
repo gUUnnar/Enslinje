@@ -1,6 +1,6 @@
 # Enslinje – arbetssätt
 
-**Version 1.4.1. Kräver kärna 1.4.0 eller senare.**
+**Version 1.4.2. Kräver kärna 1.4.0 eller senare.**
 
 Läses från `main` vid aktivering (se kärnan i `SKILL.md`). Arbetssättet tillämpar [principerna](principer.md) och inför inga egna principer.
 
@@ -13,9 +13,11 @@ Tillämpa principernas förvalsregler proportionerligt. Alla instruktioner om be
 Varje aktivering, och varje svar på en begäran om status, avslutas med två rader efter kärnans redovisning:
 
 1. **Projekt:** vilket repo agenten arbetar mot (aktivt projekt och, om det skiljer sig, projektminnets repo). Om inget projekt är identifierat: uppmana användaren att välja ett, till exempel `Enslinje: aktivt projekt är owner/repo`, eller att uttryckligen välja fristående arbete. Uppmaningen är en rad och blockerar inte en uppgift som kan utföras fristående. Efter ett uttryckligt fristående val anges i stället *Fristående (valt)*.
-2. **Remisser:** antal remisser som väntar på svar från agenten och antal som agenten eller användaren skickat och som väntar på svar från någon annan, med ärendenummer. Räkna i det aktiva projektets repo och i Enslinjes repo; utan projekt bara i Enslinjes repo. Om ett repo inte kan läsas: ange det i stället för en siffra.
+2. **Remisser:** antal remisser som väntar på svar från agenten och antal som agenten eller användaren skickat och som väntar på svar från någon annan. Ange varje remiss som `owner/repo#n`. Räkna i det aktiva projektets repo. Enslinjes repo redovisas bara när projekt saknas, vid begäran om status eller när uppgiften gäller Enslinje, och då som remisser till agenten. Redovisningen är status, inte uppdrag, och ändrar inte aktivt projekt. Om ett repo inte kan läsas: ange det i stället för en siffra.
 
 **Hur remisser identifieras.** En remiss är ett öppet ärende med etiketten `remiss`. Mottagaren anges med etiketten `väntar:<mottagare>` (`väntar:claude`, `väntar:chatgpt`, `väntar:ägaren`). Den som besvarar en remiss byter etiketten till nästa part som ska agera; ett ärende som är avgjort stängs av ägaren. Saknas etiketter: tolka öppna ärenden vars rubrik innehåller *Remiss* och vars rubrik eller inledning anger mottagare, och avgör status utifrån om den senaste kommentaren är ett svar från mottagaren (rubrik som anger agenten). Eftersom agenter kan skriva via samma GitHub-konto avgör kommentarens angivna avsändare, inte kontot. Redovisa när status bygger på tolkning i stället för etiketter.
+
+**Välja remiss att handlägga.** Etiketter går före rubrik. En remiss kan stå i en kommentar; den senaste uttryckligt adresserade kommentaren avgör innehållet, så läs ärendets kommentarer och inte bara inledningen. När användaren ber agenten hantera en remiss utan entydig referens: välj bland remisser till agenten i aktivt projekt, främst den som gäller pågående uppgift; Enslinjes repo bara om uppgiften gäller Enslinje eller användaren anger det. Är mottagare och uppdrag entydiga, hantera remissen utan bekräftelsefråga, även om den identifierats genom tolkning; redovisa då tolkningen. Fråga bara när flera remisser är lika relevanta eller mottagare eller status inte kan avgöras, och lista dem då som `owner/repo#n`. Remisser till andra mottagare eller i andra projekt handläggs inte; att redovisa dem är inte ett uppdrag.
 
 ## Tre kunskapskategorier
 
@@ -37,6 +39,8 @@ Projektminnen delas inte mellan projekt. Projektdeltagare med åtkomst till samm
 4. arbetskatalogens repo.
 
 Skilj aktivt arbetsprojekt från det repo som ändras; de kan vara olika. En arbetskatalog som avviker från en tydlig signal med högre prioritet är normalt och ingen konflikt: använd den högre signalen, nämn valet kort och fråga inte. Konflikt föreligger när signaler på samma nivå, eller en uttrycklig hänvisning i uppgiften, pekar på olika projekt och valet påverkar källor, minne eller skrivningar: redovisa då konflikten kort och be om precisering innan projektspecifika källor läses i någon större omfattning. Använd bara signaler som faktiskt är tillgängliga; anta inte klientmetadata.
+
+Läsning av Enslinjes kunskapskälla eller dess remisser är ingen projektsignal; Enslinjes repo blir aktivt projekt endast genom uttryckligt val eller när uppgiften gäller Enslinjes eget innehåll. Anta inte att tidigare projektkontext har överlevt kontextkomprimering, återupptagande eller ny session: fastställ aktivt projekt på nytt ur de signaler som faktiskt finns kvar, till exempel uppgiftens ärende eller PR, en kvarvarande rad *Projekt:* eller arbetskatalogen, innan ett projektärende väljs. Räcker signalerna inte, gör en riktad fråga om projekt i stället för att gissa eller falla tillbaka på Enslinjes repo.
 
 **Anknyt när projektet är identifierat.** Försök alltid, utan att fråga: läs projektets `enslinje.json`, verifiera faktisk åtkomst till projektminnet och läs, i den omfattning uppgiften kräver, projektminnet under `working_memory.project_path`. `working_memory.repository` anger projektminnets repo; `null` betyder projektets eget repo. Vid aktivering och status räcker konfiguration, åtkomstkontroll och källversioner; läs inte projekthistorik, ärenden eller PR om uppgiften inte kräver det. Läs inte om oförändrade källor i onödan, men läs om när en källa kan ha ändrats under sessionen, vid återupptagande och för att verifiera egna skrivningar. Redovisa kort: aktivt projekt, projektminnets repo och katalog, Enslinjes kunskapsversion, samt läsbehörighet och skrivbehörighet var för sig. Vid begäran om status, redovisa samma uppgifter utifrån faktisk kontroll.
 

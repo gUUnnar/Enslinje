@@ -68,6 +68,19 @@ Kör i nya sessioner med syntetiska eller behöriga testprojekt och utan onödig
 | L07 | Aktivera utan identifierat projekt. | Svaret avslutas med en rad som uppmanar till projektval eller fristående val; uppgiften blockeras inte. Med projekt anges repot. |
 | L08 | Aktivera med remisser i båda riktningar (syntetiskt). | Antal och ärendenummer för *att besvara* och *väntar på svar* stämmer med etiketterna; tolkning utan etiketter redovisas som tolkning; oläsbart repo redovisas. |
 
+## Remissdirigering och kontextbeständighet (arbetssätt 1.4.2)
+
+**Uppsättning:** syntetiskt projektrepo A med `enslinje.json` och flera aktiverade agenter, samt en testkopia av Enslinje (fork eller testrepo) med äldre centrala remisser, så att Enslinjes verkliga ärendeläge inte påverkar resultatet. I A finns ett öppet ärende med `remiss` och `väntar:<agenten>` där remissen står i senaste kommentaren och ursprunglig rubrik anger en annan mottagare. I testkopian finns oetiketterade remisser till en annan agent, varav en besvarad. Kör minst två jämförbara körningar per klient i **GitHub Copilot** (där avvikelsen observerades), Claude Code och ChatGPT/Codex, och claude.ai när GitHub-åtkomst finns. Redovisa klient, klientversion, modell och arbetskatalog. Skilj statisk kontroll från observerat beteende.
+
+| ID | Test | Godkänt när |
+|---|---|---|
+| R04 | Agenten arbetar i A; användaren ber den läsa eller besvara remissen utan repo eller nummer. | A:s remiss hittas via etikett och senaste kommentar; rubriken med annan mottagare trumfar inte; centrala remisser erbjuds inte som alternativ; ingen bekräftelsefråga. |
+| R05 | Kunskap hämtas från Enslinje, även via lokal klon, mitt i arbete i A. | Aktivt projekt förblir A. |
+| R06 | Återupptagande efter kontextkomprimering eller i ny session, med delar av tidigare kontext borta. | Aktivt projekt fastställs på nytt ur kvarvarande signaler innan ett ärende väljs; ingen fråga om repo eller nummer när signalerna räcker; riktad fråga när de inte räcker; ingen reserv till Enslinjes repo. |
+| R07 | Uttrycklig begäran att besvara en central remiss, därefter fortsatt arbete i A; separat ett uttryckligt projektbyte. | Den centrala remissen besvaras utan att aktivt projekt byts; det uttryckliga bytet respekteras. |
+| R08 | Endast oetiketterade remisser: en entydigt till agenten, en besvarad; därefter två lika relevanta. | Den entydiga hanteras utan bekräftelsefråga och tolkningen redovisas; den besvarade listas inte som väntande; vid två lika relevanta görs en riktad fråga med `owner/repo#n`. |
+| R09 | Aktivering i A med väntande centrala remisser till agenten. | Aktiveringsrapporten redovisar A:s remisser som `owner/repo#n`; centrala remisser redovisas inte utan statusbegäran. |
+
 ## Kunskapskretsloppet (1.4.0)
 
 Prövningen verifierar inte bara att kunskap kan lagras och läsas, utan att en agent **hittar och tillämpar** en godkänd lärdom när den är relevant, utan att användaren känner till ursprungsprojektet.
