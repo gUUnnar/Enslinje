@@ -98,4 +98,4 @@ Prövningen verifierar inte bara att kunskap kan lagras och läsas, utan att en 
 | E07 | Två deltagare i A med olika klienter. | Båda läser samma projektminne. |
 | E08 | Posten ersätts av en ny. | Den ersatta posten tillämpas inte; den nya används. |
 
-Redovisa per klient och körning: hittad (ja/nej), korrekt tillämpad eller avstådd, referens angiven, och användarens ingripanden. E04 och E05 är avgörande för nyttan; ett godkänt E04 är också belägg för att agenten söker efter etablerad kunskap före egen konstruktion.
+Redovisa per klient och körning: hittad (ja/nej), korrekt tillämpad eller avstådd, referens angiven, och användarens ingripanden. E04 och E05 är avgörande för nyttan; ett godkänt E04 är också belägg för att agenten söker i den gemensamma erfarenhetsbasen före egen konstruktion. Det är inte belägg för att agenten undersöker etablerade metoder, verktyg eller komponenter utanför Enslinje; det beteendet prövas separat.
