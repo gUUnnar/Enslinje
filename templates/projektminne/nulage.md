@@ -8,6 +8,7 @@
 ## Huvudsyfte
 Bärande för allt arbete i projektet (princip P-01). Ändras bara genom användarens beslut.
 
+- **Status:** Utkast / Godkänt [ÅÅÅÅ-MM-DD, av vem]
 - **Resultat:** [Vad arbetet ska åstadkomma och vilket problem det löser.]
 - **För vem:** [Målgrupp eller användare.]
 - **Framgång avgörs av:** [Hur vi vet att huvudsyftet är uppnått.]

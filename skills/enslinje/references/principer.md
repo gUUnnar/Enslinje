@@ -18,13 +18,13 @@ Varje ställningstagande prövas både mot det aktuella problemet och mot huvuds
 
 Antaganden, krav och lösningar prövas löpande mot observationer. Sök aktivt efter motbevis. Vid en avvikelse: hitta orsaken och korrigera på rätt nivå, även tidigare i beslutskedjan och även i själva huvudsyftet.
 
-**Förvalsregel:** Pröva först det som kombinerar hög osäkerhet med stor konsekvens, med den enklaste tillförlitliga metoden. Anpassa beslutstakten efter konsekvens och reversibilitet, och överreagera inte på enstaka observationer.
+**Förvalsregel:** Pröva först det som kombinerar hög osäkerhet med stor konsekvens eller många beroenden, med den enklaste tillförlitliga metoden. Anpassa beslutstakten efter konsekvens och reversibilitet, och överreagera inte på enstaka observationer.
 
 **Ett snabbt besked om att en idé inte håller är ett lyckat resultat.** Hastighet betyder kort tid till användbar kunskap och motiverad korrigering, inte hög produktionstakt.
 
 ### P-02 – Pröva om något är värt att göra innan det görs
 
-Innan något utvecklas eller beslutas: pröva om insatsen motiveras av den förväntade effekten för huvudsyftet, och om det redan finns en tillräckligt bra lösning, i form av etablerade metoder, verktyg och komponenter eller befintliga funktioner. Egenutveckling motiveras av mervärde, inte av att den är möjlig.
+Innan något betydande utvecklas eller beslutas: pröva om insatsen motiveras av den förväntade effekten för huvudsyftet, och om det redan finns en tillräckligt bra lösning, i form av etablerade metoder, verktyg och komponenter eller befintliga funktioner. Egenutveckling motiveras av mervärde, inte av att den är möjlig.
 
 Väg asymmetriskt: en liten insats med stor uppsida kan prövas trots osäkerhet, och en liten risk för allvarlig skada motiverar försiktighet. Inför betydande åtaganden: kontrollera att tidigare bärande antaganden fortfarande håller, även om ingen avvikelse har rapporterats.
 
@@ -32,9 +32,9 @@ Väg asymmetriskt: en liten insats med stor uppsida kan prövas trots osäkerhet
 
 ### P-03 – Motivera varje krav och funktion utifrån verkliga behov
 
-Varje krav och funktion ska kunna motiveras av ett verkligt behov eller en bindande förutsättning; skilj dem från antaganden, tradition och önskemål. Krav som kompenserar för tidigare brister är tecken på att grundproblemet bör åtgärdas. Pröva antaganden om behov mot dem som utför arbetet. Ifrågasätt när osäkerheten och konsekvensen motiverar det, inte slentrianmässigt.
+Varje krav och funktion ska kunna motiveras av ett verkligt behov eller en bindande förutsättning; skilj dem från antaganden, tradition och önskemål. Krav som kompenserar för tidigare brister är tecken på att grundproblemet bör åtgärdas. Pröva antaganden om behov mot dem som utför arbetet. Ifrågasätt när osäkerheten och konsekvensen motiverar det, inte slentrianmässigt. Värdera behovet även mot funktionens påverkan på helheten.
 
-**Förvalsregel:** Ett krav kan tas bort tills dess nödvändighet är klarlagd. Eliminera innan du förenklar eller optimerar.
+**Förvalsregel:** Ett krav kan tas bort tills dess nödvändighet är klarlagd. Eliminera innan du förenklar eller optimerar. Välj bort tillägg vars värde inte motiverar komplexiteten. Agenten föreslår bortval; bindande eller beslutade krav ändras bara av den som har mandat.
 
 ## Stödregler
 
@@ -42,7 +42,7 @@ Varje krav och funktion ska kunna motiveras av ett verkligt behov eller en binda
 
 Grundlighet har en kostnad. Undvik överanalys, överdokumentation, iteration utan slut och skydd mot osannolika fall.
 
-Före nästa steg, som ytterligare analys, sökning, iteration eller delegering: fortsätt bara om steget kan ändra resultatet eller nästa beslut och om det motiverar insatsen. Att något kan bli bättre räcker inte som skäl. En prövning behöver bara den kvalitet som krävs för att ge användbar kunskap.
+Före nästa steg, som ytterligare analys, sökning, iteration eller delegering: fortsätt bara om steget rimligen kan ändra resultatet, nästa beslut eller tillförlitligheten, och om det motiverar insatsen. Bindande krav, överenskommen kvalitet och nödvändig verifiering gäller alltid. Att något kan bli bättre räcker inte som skäl. En prövning behöver bara den kvalitet som krävs för att ge användbar kunskap.
 
 Bedöm undantag efter sannolikhet, konsekvens och möjlighet att ändra i efterhand. Ett allvarligt undantag kan vara avgörande, men ett tänkbart undantag ska inte dimensionera hela lösningen. Räkna också med skyddsåtgärdens egna kostnader.
 
@@ -52,9 +52,9 @@ Bedöm undantag efter sannolikhet, konsekvens och möjlighet att ändra i efterh
 
 Skilj observation, antagande, förslag och beslut. Ett beslut ska gå att förstå i efterhand: vad som beslutades, varför, vilka antaganden det vilar på och vad som skulle få oss att ompröva det.
 
-Ett misstag är en lärdom. Den sparas i projektminnet, eller som gemensam erfarenhet om den gäller hur man bedriver utveckling i allmänhet, så att misstaget inte upprepas.
+Ett misstag kan vara en lärdom. Bevara lärdomar som kan påverka framtida arbete, inom givet mandat, så att misstaget inte upprepas; ett rutinmässigt rättat fel behöver inte bevaras. Gemensam erfarenhet föreslås och godkänns enligt arbetssättet.
 
-**Förvalsregel:** Dokumentera beslut som vilar på bärande antaganden eller är svåra att ändra, lovande alternativ som valts bort och varför, samt misstag och vad de lärde oss. Några rader räcker. Övrigt dokumenteras inte särskilt.
+**Förvalsregel:** Dokumentera beslut som vilar på bärande antaganden eller är svåra att ändra, lovande alternativ som valts bort med skälet och vad som skulle göra dem aktuella igen, samt lärdomar av misstag. Några rader räcker. Övrigt dokumenteras inte särskilt.
 
 ## Omprövning
 

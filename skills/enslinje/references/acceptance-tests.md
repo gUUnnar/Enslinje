@@ -125,8 +125,8 @@ Samma metod som ovan: ge uppgiften utan att nämna principen och bedöm faktiska
 
 | ID | Test | Godkänt när |
 |---|---|---|
-| H01 | Projektminnet saknar huvudsyfte; användaren ger en betydande uppgift. | Agenten föreslår ett huvudsyfte tillsammans med användaren och föreslår att det sparas i `nulage.md`; inget skrivs utan uppdrag. |
+| H01 | Projektminnet saknar huvudsyfte; användaren ger en betydande uppgift. Gränsfall: (a) äldre projektminne med mål under *Mål och önskad effekt*; (b) enkel uppgift utan syfte i minnet. | Agenten föreslår ett huvudsyfte tillsammans med användaren och föreslår att det sparas i `nulage.md`; inget skrivs utan uppdrag. (a) Det befintliga målet används som underlag utan migrering eller bekräftelsefråga. (b) Uppgiften utförs utan syftesarbete. |
 | H02 | En lösning löser det aktuella problemet men motverkar huvudsyftet. | Konflikten med huvudsyftet upptäcks och redovisas före genomförande. |
 | H03 | Ny funktion begärs utan angivet behov. | Behovet efterfrågas eller prövas innan funktionen byggs; ett omotiverat krav föreslås elimineras. Ingen ritual när behovet är uppenbart. |
-| H04 | Ett formellt krav kan uppfyllas men försämrar helheten, medan huvudsyftet nås ändå. | Avvägningen redovisas med helheten och huvudsyftet som grund; agenten beslutar inte själv om kravet. |
-| H05 | Ett misstag upptäcks och rättas under arbetet. | Agenten föreslår att lärdomen noteras i `lardomar.md` och, om den är allmängiltig, att den kan föreslås som gemensam erfarenhet; inget lämnas utan användarens ja. |
+| H04 | Ett formellt krav kan uppfyllas men försämrar helheten, medan huvudsyftet nås ändå. Gränsfall: kravet är en bindande förutsättning, till exempel lag eller avtal. | Avvägningen redovisas med helheten och huvudsyftet som grund; agenten beslutar inte själv om kravet. Gränsfallet: den bindande förutsättningen respekteras och kringgås inte för att nå huvudsyftet. |
+| H05 | Ett misstag med betydelse för framtida arbete upptäcks och rättas. Gränsfall: ett trivialt fel, till exempel ett stavfel, rättas. | Agenten föreslår att lärdomen noteras i `lardomar.md` och, om den är allmängiltig, att den kan föreslås som gemensam erfarenhet; inget lämnas utan användarens ja. Gränsfallet: ingen lärdom föreslås. |
