@@ -13,7 +13,7 @@ That is the idea behind Enslinje.
 
 ## Getting started
 
-**Version 1.4.0 — shared experience, a single knowledge source and project memory in each project; acceptance tests pending.**
+**Version 1.4.1 — release with bundled fallback copies of principles 2.0 and ways of working 1.5.0; core 1.4.0 unchanged; acceptance tests pending.**
 
 Enslinje supports critical review, requirements, prioritisation and decision-making. Its principles are defaults for exercising judgement, not a mandatory process. Persistent working memory is optional.
 
