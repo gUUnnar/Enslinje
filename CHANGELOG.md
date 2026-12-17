@@ -1,5 +1,10 @@
 # Changelog
 
+## Release 1.4.1 (kärna 1.4.0)
+
+- Paketrelease som förnyar de medföljande reservkopiorna: principer 2.0, arbetssätt 1.5.0, erfarenheter och acceptanstester enligt `main`. Kärnan (`SKILL.md`) är oförändrad.
+- Samma releaseversion i samtliga manifest (`.claude-plugin`, `.codex-plugin`, `plugin.json`). Installerade paket behöver uppdateras i respektive klient; normal aktivering hämtar redan aktuell kunskap från `main`.
+
 ## Principer 2.0 och arbetssätt 1.5.0 (kärna 1.4.0)
 
 - Ägarens inriktning 2026-12-17: tre kärnprinciper och två stödregler i stället för åtta principer. Ny numrering; principtexten är under hälften av tidigare längd.
