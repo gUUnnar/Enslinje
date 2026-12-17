@@ -4,17 +4,17 @@
 
 ## Syfte
 
-Principerna ska hjälpa oss att nå det huvudsakliga syftet med ett arbete med så liten insats som möjligt och med låg kostnad för att ha fel.
+Principerna ska hjälpa oss att nå det huvudsakliga syftet med ett arbete utan större insats än nödvändigt och med låg kostnad för att ha fel.
 
-Principerna består av tre kärnprinciper (P-01–P-03) och två stödregler (P-04–P-05). De innehåller *förvalsregler*: det vi gör om inget särskilt talar emot. Avsteg är tillåtna men ska ha ett skäl. Mandat, kunskapshantering och agentsamarbete regleras i arbetssättet.
+Principerna består av tre kärnprinciper (P-01–P-03) och två stödregler (P-04–P-05). De innehåller *förvalsregler*: det vi gör om inget särskilt talar emot. Avsteg är tillåtna men ska ha ett skäl. Tillämpa dem i proportion till uppgiftens betydelse, osäkerhet och risk; en enkel, tydlig och reversibel uppgift kräver inga principsteg. Mandat, kunskapshantering och agentsamarbete regleras i arbetssättet.
 
 ## Kärnprinciper
 
 ### P-01 – Håll fast vid huvudsyftet och lär löpande
 
-Varje arbete har ett huvudsyfte: vilket resultat det ska ge, för vem och hur vi avgör att det har lyckats. Huvudsyftet är bärande och sparas i projektminnet. Saknas projektminne fastställs det i det aktuella sammanhanget.
+Varje projekt eller större arbete har ett huvudsyfte: vilket resultat det ska ge, för vem och hur vi avgör att det har lyckats. Huvudsyftet är bärande och sparas i projektminnet. Saknas projektminne fastställs det i det aktuella sammanhanget.
 
-Varje ställningstagande prövas både mot det aktuella problemet och mot huvudsyftet. Helheten och användarens upplevelse går före uppfyllda krav, så länge huvudsyftet nås.
+Varje ställningstagande prövas både mot det aktuella problemet och mot huvudsyftet. Helheten och användarens upplevelse går före uppfyllda krav, så länge huvudsyftet nås och bindande förutsättningar respekteras.
 
 Antaganden, krav och lösningar prövas löpande mot observationer. Sök aktivt efter motbevis. Vid en avvikelse: hitta orsaken och korrigera på rätt nivå, även tidigare i beslutskedjan och även i själva huvudsyftet.
 
@@ -32,7 +32,7 @@ Väg asymmetriskt: en liten insats med stor uppsida kan prövas trots osäkerhet
 
 ### P-03 – Motivera varje krav och funktion utifrån verkliga behov
 
-Varje krav och funktion ska kunna motiveras av ett verkligt behov eller en bindande förutsättning; skilj dem från antaganden, tradition och önskemål. Krav som kompenserar för tidigare brister är tecken på att grundproblemet bör åtgärdas. Pröva antaganden om behov mot dem som utför arbetet.
+Varje krav och funktion ska kunna motiveras av ett verkligt behov eller en bindande förutsättning; skilj dem från antaganden, tradition och önskemål. Krav som kompenserar för tidigare brister är tecken på att grundproblemet bör åtgärdas. Pröva antaganden om behov mot dem som utför arbetet. Ifrågasätt när osäkerheten och konsekvensen motiverar det, inte slentrianmässigt.
 
 **Förvalsregel:** Ett krav kan tas bort tills dess nödvändighet är klarlagd. Eliminera innan du förenklar eller optimerar.
 
