@@ -1,5 +1,18 @@
 # Changelog
 
+## Principer 2.0 och arbetssätt 1.5.0 (kärna 1.4.0)
+
+- Ägarens inriktning 2026-12-17: tre kärnprinciper och två stödregler i stället för åtta principer. Ny numrering; principtexten är ungefär en tredjedel av tidigare längd.
+- P-01 *Håll fast vid huvudsyftet och lär löpande* (tidigare P-01 syfte och P-04). Huvudsyftet är bärande och sparas i projektminnet; varje ställningstagande prövas mot både aktuellt problem och huvudsyfte; helhet och användarupplevelse går före uppfyllda krav så länge huvudsyftet nås (tidigare P-03).
+- P-02 *Pröva om något är värt att göra innan det görs* (tidigare P-01 satsning och agentregeln om etablerade lösningar).
+- P-03 *Motivera varje krav och funktion utifrån verkliga behov* (tidigare P-02).
+- P-04 *Gör inte mer än syftet kräver* (tidigare P-05, utvidgad mot överarbete; tar över avslutsregeln från arbetssättet).
+- P-05 *Gör beslut begripliga och lär av misstag* (tidigare P-06 och P-07). Misstag är lärdomar.
+- Till arbetssättet: kunskapshantering (tidigare P-08), samarbete med användaren och ändamålsenligt modellval (tidigare avsnittet om AI-agenter). Nytt avsnitt om huvudsyftet; P-hänvisningar omnumrerade.
+- Projektminnesmallar: `nulage.md` får avsnittet *Huvudsyfte*; ny `lardomar.md`.
+- Acceptanstester H01–H05; B06 omnumrerad. Beteendeeffekten är inte verifierad.
+- Ingen ny kärna krävs. Reservkopiorna i installerade paket (principer 1.1, arbetssätt 1.4.0) avviker nu mer och bör förnyas vid nästa release.
+
 ## Principer 1.2 och arbetssätt 1.4.3 (kärna 1.4.0)
 
 - Ägarbeslut 2026-12-16 (#2, #3) efter remiss och sammanvägning. Baslinjeprövningen i Claude Code (10 av 10 godkända med föregående text) visade ingen brist; ändringarnas beteendeeffekt är inte verifierad. X02, X03, B07 och andra klienter, däribland Copilot, återstår.

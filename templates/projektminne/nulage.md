@@ -5,8 +5,12 @@
 - **Källa:** [Beslut, möte eller dokument]
 - **Informationsklassning och behörighet:** [Vilka får läsa/skriva?]
 
-## Mål och önskad effekt
-[Problemet, målgruppen och vad som ska bli bättre.]
+## Huvudsyfte
+Bärande för allt arbete i projektet (princip P-01). Ändras bara genom användarens beslut.
+
+- **Resultat:** [Vad arbetet ska åstadkomma och vilket problem det löser.]
+- **För vem:** [Målgrupp eller användare.]
+- **Framgång avgörs av:** [Hur vi vet att huvudsyftet är uppnått.]
 
 ## Aktuell riktning
 [Två–fyra meningar om vad som gäller nu. Länka till godkända beslut.]

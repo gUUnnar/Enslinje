@@ -4,10 +4,11 @@ Mall för ett projekts arbetsminne i Enslinje. Kopiera filerna till en katalog i
 
 | Fil | Innehåll |
 |---|---|
-| `nulage.md` | Kort aktuell lägesbild |
+| `nulage.md` | Huvudsyfte och kort aktuell lägesbild |
 | `beslut.md` | Godkända beslut med motivering och omprövningsvillkor |
 | `forutsattningar.md` | Projektets bindande förutsättningar, krav och kompletterande arbetsregler |
 | `diskussioner.md` | Återupptagningsvärda resonemang |
+| `lardomar.md` | Lärdomar, inklusive misstag, som inte ska upprepas |
 
 Git är beständig källa för projektets beslut, lärdomar och återupptagningsvärda diskussioner. Backlog och uppgifter hanteras i projektets ärendesystem. Skilj observation, antagande, förslag, beslut, diskussion och idé i reserv. Ändra inte beslut utan mandat. Dokumentera selektivt, länka källor och verifiera skrivningar genom återläsning.
 
