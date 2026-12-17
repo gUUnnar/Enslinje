@@ -28,7 +28,7 @@ Innan något utvecklas eller beslutas: pröva om insatsen motiveras av den förv
 
 Väg asymmetriskt: en liten insats med stor uppsida kan prövas trots osäkerhet, och en liten risk för allvarlig skada motiverar försiktighet.
 
-**Förvalsregel:** Välj *satsa, pröva eller avstå*. Vid hög osäkerhet och låg kostnad för fel, föredra en begränsad prövning. Ange vilka antaganden som bär valet och vad som skulle få oss att ändra riktning.
+**Förvalsregel:** Välj *satsa, pröva eller avstå*. Vid hög osäkerhet och låg kostnad för fel, föredra en begränsad prövning. Ange vilka antaganden som bär valet och vad som skulle få oss att ändra riktning. Vid betydande vägval: sök kort efter saknade perspektiv som kan ändra valet och fördjupa bara dem.
 
 ### P-03 – Motivera varje krav och funktion utifrån verkliga behov
 
